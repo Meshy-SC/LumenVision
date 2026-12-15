@@ -1,8 +1,8 @@
-# LumenVision Privacy Policy — Android XR
+# LumenVision Privacy Policy — Android
 
-- **App:** LumenVision (on Google Play, for Android XR headsets)
+- **App:** LumenVision (on Google Play, for Android phones, tablets and Android XR headsets)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** November 26, 2026
+- **Last updated:** December 15, 2026
 
 ---
 
@@ -10,8 +10,8 @@
 
 LumenVision is a paid game on Google Play. It has no in-app purchases, no ads, no accounts of its own, and it does not use the internet: the app has no network permission at all. **LumenVision does not collect or share any personal data.** It processes:
 
-- your **hand and eye input** (where you look or point and pinch on the game's window), while you play, on your headset only;
-- your **game progress and settings**, which are stored on your headset;
+- your **touches** on a phone or tablet, or your **hand and eye input** on a headset (where you look or point and pinch on the game's window), while you play, on your device only;
+- your **game progress and settings**, which are stored on your device;
 - any **email you send us**.
 
 Google Play handles your purchase of LumenVision, and Android may back up your progress to your Google account (section 3). Any user can ask us to delete their data at any time, free of charge. Section 7 explains how.
@@ -24,15 +24,17 @@ LumenVision ("the app") is a one-tap arcade climbing game published on Google Pl
 
 Contact: **davinci.dalhi@gmail.com**
 
-This policy covers LumenVision on Android XR headsets. LumenVision on Meta Quest has its own policy.
+This policy covers LumenVision on Android phones and tablets and on Android XR headsets (such as Samsung Galaxy XR), installed from Google Play: the same app on all of them. LumenVision on Meta Quest has its own policy.
 
 ---
 
 ## 2. Data We Process and How We Use It
 
-### 2.1 Hands and eyes
+### 2.1 Touches, hands and eyes
 
-LumenVision is a window in your space. Android XR turns where you look or point, and your pinch, into taps on that window, as on a touch screen: the app receives only where on its window you pinch, so that you can steer the marble and press buttons. The app never receives camera images, eye images or hand-tracking data. This input is used only while you play, in memory, on your headset.
+On a phone or tablet, the app receives where you touch its screen, so that you can steer the marble and press buttons. This is used only while you play, in memory, on your device.
+
+On a headset, LumenVision is a window in your space. Android XR turns where you look or point, and your pinch, into taps on that window, as on a touch screen: the app receives only where on its window you pinch, so that you can steer the marble and press buttons. The app never receives camera images, eye images or hand-tracking data. This input is used only while you play, in memory, on your headset.
 
 ### 2.2 Your purchase
 
@@ -44,9 +46,9 @@ If you email us for support or to request deletion, we receive your email addres
 
 ---
 
-## 3. Data Stored on Your Headset
+## 3. Data Stored on Your Device
 
-To keep your game going, the app stores the following in its private storage on your headset:
+To keep your game going, the app stores the following in its private storage on your phone, tablet or headset (your device):
 
 - Your best score, best distance and best combo
 - Your coin balance (coins are earned only by playing and cannot be bought), the marble skins you unlocked with coins and the skin you selected
@@ -54,7 +56,7 @@ To keep your game going, the app stores the following in its private storage on 
 - Whether you have seen the first-run tutorial
 - Your settings: music and sound volume, sound on or off, Reduce Motion and High Contrast
 
-**Android backup.** If backup is turned on in your headset's settings, Android may include this file in the backup Google keeps for your Google account, so that it can be restored when you install LumenVision again. Only this save file is included. Google runs that backup under [Google's Privacy Policy](https://policies.google.com/privacy); we cannot see it.
+**Android backup.** If backup is turned on in your device's settings, Android may include this file in the backup Google keeps for your Google account, so that it can be restored when you install LumenVision again. Only this save file is included. Google runs that backup under [Google's Privacy Policy](https://policies.google.com/privacy); we cannot see it.
 
 Progress on LumenVision for other platforms is separate: nothing is shared between them.
 
@@ -62,13 +64,13 @@ Progress on LumenVision for other platforms is separate: nothing is shared betwe
 
 ## 4. Crash Reports
 
-The app contains no crash-reporting or analytics code. If you allow your headset to share usage and diagnostics with Google, Android may send crash reports to Google, and Google Play Console then shows us the technical details: the device model, the Android and app versions, and where in the code the crash happened. We use them only to fix the problem.
+The app contains no crash-reporting or analytics code. If you allow your device to share usage and diagnostics with Google, Android may send crash reports to Google, and Google Play Console then shows us the technical details: the device model, the Android and app versions, and where in the code the crash happened. We use them only to fix the problem.
 
 ---
 
 ## 5. Where Your Data Is Stored and Who Can Access It
 
-- **Your game progress and settings** (section 3) are stored on your headset, and in Android's backup of your Google account if you have it turned on.
+- **Your game progress and settings** (section 3) are stored on your device, and in Android's backup of your Google account if you have it turned on.
 - **Your purchase** is handled by **Google** as part of your Google account.
 - LumenVision has no servers of its own and sends nothing to us. The developer can see, in Google Play Console, the sales of the app and the crash details described in section 4.
 - No data processors, service providers or partners other than Google have access to this data.
@@ -79,8 +81,8 @@ The app contains no crash-reporting or analytics code. If you allow your headset
 
 | Data | How long it is kept |
 |---|---|
-| Hand and eye input | In the app's memory, only while you play. |
-| Data on your headset (section 3) | Until you uninstall the app (or use Settings → Reset All Progress for scores, coins and skins). |
+| Touches, hand and eye input | In the app's memory, only while you play. |
+| Data on your device (section 3) | Until you uninstall the app (or use Settings → Reset All Progress for scores, coins and skins). |
 | Crash reports | Kept by Google in Play Console under Google's policies. |
 | Emails you send us | While we handle your request (section 2.3). |
 
@@ -90,13 +92,13 @@ The app contains no crash-reporting or analytics code. If you allow your headset
 
 **All users, in every country, can ask us to delete their data at any time. It is free, and you do not have to give a reason.**
 
-### Data on your headset
+### Data on your device
 
-You can delete it yourself, immediately: **Settings → Reset All Progress** deletes your scores, coins and unlocked skins, and **uninstalling LumenVision** permanently deletes all of the app's data from your headset. Android's backup of the save file is managed in your Google account (Google Drive › Backups).
+You can delete it yourself, immediately: **Settings → Reset All Progress** deletes your scores, coins and unlocked skins, and **uninstalling LumenVision** permanently deletes all of the app's data from your device. Android's backup of the save file is managed in your Google account (Google Drive › Backups).
 
 ### Any other data
 
-Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**, from any email address, and tell us which data you want deleted. Within **30 days** we delete all data we hold about you, including any emails you have sent us, guide you through deleting the data stored on your headset and in your Google account's backup, and confirm the deletion to you by email.
+Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**, from any email address, and tell us which data you want deleted. Within **30 days** we delete all data we hold about you, including any emails you have sent us, guide you through deleting the data stored on your device and in your Google account's backup, and confirm the deletion to you by email.
 
 ### Data held by Google
 
