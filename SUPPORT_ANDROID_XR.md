@@ -1,6 +1,6 @@
 # LumenVision Support — Android
 
-LumenVision is a one-tap arcade climbing game for Android phones, tablets and Android XR headsets, published by Meshy on Google Play: one purchase, the same app on all of them (Android 12L or later on phones and tablets).
+LumenVision is a one-tap arcade climbing game for Android phones, tablets and Android XR headsets, published by Meshy on Google Play: one purchase, the same app on all of them (Android 10 or later on phones and tablets).
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
 ## Playing
