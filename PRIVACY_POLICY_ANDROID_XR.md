@@ -2,16 +2,17 @@
 
 - **App:** LumenVision (on Google Play, for Android phones, tablets and Android XR headsets)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 15, 2026
+- **Last updated:** December 18, 2026
 
 ---
 
 ## Summary
 
-LumenVision is a paid game on Google Play. It has no in-app purchases, no ads, no accounts of its own, and it does not use the internet: the app has no network permission at all. **LumenVision does not collect or share any personal data.** It processes:
+LumenVision is a paid game on Google Play. It has no in-app purchases, no ads and no accounts of its own. The game plays offline; the app uses the internet only for its best-score leaderboard, through **Google Play Games**. It processes:
 
 - your **touches** on a phone or tablet, or your **hand and eye input** on a headset (where you look or point and pinch on the game's window), while you play, on your device only;
 - your **game progress and settings**, which are stored on your device;
+- if you sign in to Play Games, your **best score**, which the app sends to Google, and which other players see with your Play Games profile name and picture (section 2.3);
 - any **email you send us**.
 
 Google Play handles your purchase of LumenVision, and Android may back up your progress to your Google account (section 3). Any user can ask us to delete their data at any time, free of charge. Section 7 explains how.
@@ -40,7 +41,18 @@ On a headset, LumenVision is a window in your space. Android XR turns where you 
 
 You buy LumenVision from Google Play. Google processes your payment and your Google account under [Google's Privacy Policy](https://policies.google.com/privacy); we never receive your payment details. Google Play reports sales to us as totals and per-order records without your payment details, as it does for every developer.
 
-### 2.3 Emails you send us
+### 2.3 Leaderboard (Google Play Games)
+
+LumenVision has one leaderboard: the best score of your climbs (the points shown at the end of a run).
+
+- **Signing in:** the leaderboard uses your **Google Play Games profile**. Android signs you in automatically if you already use Play Games; otherwise Google offers to create a profile when you open the leaderboard (the trophy button on the main screen). You can play without signing in: your best score then stays on your device.
+- **What is sent:** while you are signed in, when a run sets a new best score and when the app starts, the app sends your best score to Google through the Google Play Games Services library, which is Google's code inside the app. Google keeps your best score under your Play Games player ID.
+- **What other players see:** your best score with your Play Games profile name and picture, on LumenVision's leaderboard in Google's Play Games screens, according to your Play Games profile's visibility settings.
+- **On your device:** the app does not save the leaderboard or other players' names.
+
+Google processes your Play Games profile, player ID and score under [Google's Privacy Policy](https://policies.google.com/privacy) and the Play Games settings of your Google account.
+
+### 2.4 Emails you send us
 
 If you email us for support or to request deletion, we receive your email address, your message, and anything you include. We use it only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.
 
@@ -72,7 +84,8 @@ The app contains no crash-reporting or analytics code. If you allow your device 
 
 - **Your game progress and settings** (section 3) are stored on your device, and in Android's backup of your Google account if you have it turned on.
 - **Your purchase** is handled by **Google** as part of your Google account.
-- LumenVision has no servers of its own and sends nothing to us. The developer can see, in Google Play Console, the sales of the app and the crash details described in section 4.
+- **Your leaderboard score** is stored by **Google** with your Play Games profile, and shown to other players (section 2.3).
+- LumenVision has no servers of its own and sends nothing to us; only your best score goes to Google Play Games (section 2.3). The developer can see, in Google Play Console, the sales of the app and the crash details described in section 4.
 - No data processors, service providers or partners other than Google have access to this data.
 
 ---
@@ -83,8 +96,9 @@ The app contains no crash-reporting or analytics code. If you allow your device 
 |---|---|
 | Touches, hand and eye input | In the app's memory, only while you play. |
 | Data on your device (section 3) | Until you uninstall the app (or use Settings → Reset All Progress for scores, coins and skins). |
+| Your leaderboard score (Play Games) | Kept by Google with your Play Games profile until you delete your Play Games data (section 7). |
 | Crash reports | Kept by Google in Play Console under Google's policies. |
-| Emails you send us | While we handle your request (section 2.3). |
+| Emails you send us | While we handle your request (section 2.4). |
 
 ---
 
@@ -96,19 +110,23 @@ The app contains no crash-reporting or analytics code. If you allow your device 
 
 You can delete it yourself, immediately: **Settings → Reset All Progress** deletes your scores, coins and unlocked skins, and **uninstalling LumenVision** permanently deletes all of the app's data from your device. Android's backup of the save file is managed in your Google account (Google Drive › Backups).
 
+### Your leaderboard score
+
+Your score belongs to your Play Games profile. You can delete your Play Games data for LumenVision, or your whole Play Games profile, in your Google account's Play Games settings.
+
 ### Any other data
 
-Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**, from any email address, and tell us which data you want deleted. Within **30 days** we delete all data we hold about you, including any emails you have sent us, guide you through deleting the data stored on your device and in your Google account's backup, and confirm the deletion to you by email.
+Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**, from any email address, and tell us which data you want deleted. Within **30 days** we hide your entry from LumenVision's leaderboard (give us your Play Games profile name so we can find it; Google lets developers hide a player's score, and only you can delete it, as described above), delete all data we hold about you, including any emails you have sent us, guide you through deleting the data stored on your device and in your Google account's backup, and confirm the deletion to you by email.
 
 ### Data held by Google
 
-Your Google account, your purchase of LumenVision and Android backups are managed by Google. You can view, download or delete them with Google's own tools ([myaccount.google.com](https://myaccount.google.com/)).
+Your Google account, your Play Games profile, your purchase of LumenVision and Android backups are managed by Google. You can view, download or delete them with Google's own tools ([myaccount.google.com](https://myaccount.google.com/)).
 
 ---
 
 ## 8. Children
 
-LumenVision is meant for teens and adults (13 and older) and is not directed at children. The app has no chat, no online play and no user-generated content. If you believe a child under 13 has sent us personal data by email, contact us and we will delete it.
+LumenVision is meant for teens and adults (13 and older) and is not directed at children. The app has no chat, no online play and no user-generated content; its only online feature is the Play Games leaderboard. If you believe a child under 13 has sent us personal data by email, contact us and we will delete it.
 
 ---
 
