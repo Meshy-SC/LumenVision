@@ -1,5 +1,7 @@
 # LumenVision Privacy Policy — Android
 
+> This page has moved: https://meshy-sc.github.io/LumenVision/android-xr/privacy/
+
 - **App:** LumenVision (on Google Play, for Android phones, tablets and Android XR headsets)
 - **Publisher:** Meshy (Ahmed Dalhi)
 - **Last updated:** December 18, 2026

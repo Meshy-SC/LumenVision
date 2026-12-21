@@ -1,5 +1,7 @@
 # LumenVision Support — Meta Quest
 
+> This page has moved: https://meshy-sc.github.io/LumenVision/meta-quest/support/
+
 LumenVision is a one-tap arcade climbing game for Meta Quest, published by Meshy.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
@@ -20,6 +22,12 @@ Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 - Spend coins on the menu to unlock 10 marble skins, from Halo (40 coins) to Vesper (500 coins). Select a skin to wear it.
 - Coins exist only inside the game. They cannot be bought, and LumenVision has no in-app purchases.
 
+## Leaderboard
+
+- The trophy button on the menu opens LumenVision's leaderboard: the ten best scores, **Everyone** or **Friends** (your Meta friends who also play LumenVision), with your own row highlighted.
+- Your best score goes to the leaderboard by itself when a run beats it, and again each time the game starts. Other players see it with your Meta display name (or your Meta username if you have no display name).
+- The leaderboard needs an internet connection. The game itself plays offline; a best score set offline is sent the next time the game starts online.
+
 ## Settings
 
 Music and sound effect volume, Reduce Motion (calms idle animations and effects), High Contrast (bright edges on the machines), Send Feedback, Support, Privacy Policy, Reset All Progress, version and credits. The speaker button on the menu turns all sound on or off.
@@ -33,4 +41,4 @@ Music and sound effect volume, Reduce Motion (calms idle animations and effects)
 
 ## Privacy
 
-See the [LumenVision privacy policy for Meta Quest](PRIVACY_POLICY_MH.md).
+Your progress and settings are stored on your headset. Your best score goes to Meta's leaderboard with your Meta user ID, and other players see it with your Meta display name. LumenVision has no servers, ads or analytics. For full details, including how to delete your data, see the [LumenVision privacy policy for Meta Quest](https://meshy-sc.github.io/LumenVision/meta-quest/privacy/).

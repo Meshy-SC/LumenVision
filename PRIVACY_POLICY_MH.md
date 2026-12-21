@@ -1,8 +1,10 @@
 # LumenVision Privacy Policy — Meta Quest
 
+> This page has moved: https://meshy-sc.github.io/LumenVision/meta-quest/privacy/
+
 - **App:** LumenVision (on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 18, 2026
+- **Last updated:** December 21, 2026
 
 ---
 
@@ -11,9 +13,9 @@
 LumenVision is a paid game on the Meta Horizon Store. It has no in-app purchases, no ads and no accounts of its own, and it has a best-score leaderboard. **LumenVision collects and processes the following data:**
 
 - your **Meta user ID** (Meta's "User ID" feature), under which Meta records your leaderboard score;
-- your **Meta username** (Meta's "User profile" feature), shown next to your score on the leaderboard;
+- your **Meta display name** (or your Meta username if you have no display name) (Meta's "User profile" feature), shown next to your score on the leaderboard;
 - your **Meta friends who also play LumenVision** (Meta's "Friends" feature), to show the leaderboard among your friends;
-- your **best score**, sent to Meta's leaderboard, where other LumenVision players see it with your Meta username;
+- your **best score**, sent to Meta's leaderboard, where other LumenVision players see it with your Meta display name;
 - an **ownership check** with Meta when the app starts, so that the app knows your copy came from the Meta Horizon Store;
 - your **pointer input** (where you point and select on the game's window), while you play;
 - your **game progress and settings**, which are stored on your headset;
@@ -44,7 +46,7 @@ When the app starts, it asks Meta Horizon OS, through the Meta Horizon Platform 
 
 ### 2.2 Your Meta user ID (Meta "User ID" feature)
 
-- **What it is:** the number Meta uses to identify your Meta account inside LumenVision. It is not your username. Meta gives each app a different number for the same person, so this one cannot identify you in other apps.
+- **What it is:** the number Meta uses to identify your Meta account inside LumenVision. It is not your display name or username. Meta gives each app a different number for the same person, so this one cannot identify you in other apps.
 - **How it is processed:** LumenVision processes your user ID through the Meta Horizon Platform SDK when it sends your best score: Meta records the score under your user ID. When you open the leaderboard, the app compares your user ID with the IDs on the leaderboard to highlight your own row.
 - **What it is used for:** only for the leaderboard (section 2.3). It is not used for advertising, profiling or anything else, and it is not shown in the app.
 
@@ -53,10 +55,10 @@ When the app starts, it asks Meta Horizon OS, through the Meta Horizon Platform 
 LumenVision has one leaderboard: the best score of your climbs (the points shown at the end of a run).
 
 - **What is sent:** when a run sets a new best score, and when the app starts, LumenVision sends your best score to Meta's leaderboard through the Meta Horizon Platform SDK, under your Meta account. Meta keeps your best score.
-- **What other players see:** your **Meta username** and your best score, on LumenVision's leaderboard: in the app (the trophy button on the main screen), and in any leaderboard view Meta offers on Meta Horizon OS. Meta may also notify your Meta friends who play LumenVision when you pass their score, and notify you when they pass yours.
-- **Your Meta username (User profile):** when you open the leaderboard, the app receives from Meta the usernames of the players on it, yours included, to show them next to the scores. It does not use your profile photo.
-- **Your Meta friends (Friends):** when you choose **Friends** on the leaderboard, the app asks Meta for the leaderboard filtered to your Meta friends who also play LumenVision. The app receives only those friends' usernames and scores, never your full friends list.
-- **What it is used for:** only to show the leaderboard. The usernames, scores and friends that the app receives are shown on the screen and are not saved by the app.
+- **What other players see:** your **Meta display name** and your best score, on LumenVision's leaderboard: in the app (the trophy button on the main screen), and in any leaderboard view Meta offers on Meta Horizon OS. Meta may also notify your Meta friends who play LumenVision when you pass their score, and notify you when they pass yours.
+- **Your Meta display name (User profile):** when you open the leaderboard, the app receives from Meta the display names (or, for players without one, the usernames) of the players on it, yours included, to show them next to the scores. It does not use your profile photo.
+- **Your Meta friends (Friends):** when you choose **Friends** on the leaderboard, the app asks Meta for the leaderboard filtered to your Meta friends who also play LumenVision. The app receives only those friends' display names and scores, never your full friends list.
+- **What it is used for:** only to show the leaderboard. The display names, scores and friends that the app receives are shown on the screen and are not saved by the app.
 
 ### 2.4 Controllers and hands
 
@@ -94,7 +96,7 @@ If the app crashes, Meta Horizon OS may report it to Meta, and Meta's developer 
 
 - **Your game progress and settings** (section 3) are stored on your headset, and in Meta's cloud backup if you have it turned on.
 - **The ownership check** is handled by **Meta** as part of your Meta account.
-- **Your user ID and your leaderboard score** are stored by **Meta** on Meta's servers, under your Meta account, and your score is shown with your Meta username to other LumenVision players (section 2.3).
+- **Your user ID and your leaderboard score** are stored by **Meta** on Meta's servers, under your Meta account, and your score is shown with your Meta display name to other LumenVision players (section 2.3).
 - LumenVision has no servers of its own. The developer can see, in Meta's developer dashboard, the sales of the app and the crash details described in section 4.
 - No data processors, service providers or partners other than Meta have access to this data.
 
@@ -107,7 +109,7 @@ If the app crashes, Meta Horizon OS may report it to Meta, and Meta's developer 
 | Ownership check | In the app's memory while it runs; Meta keeps your purchase of LumenVision on your Meta account. |
 | Meta user ID | Processed each time the best score is sent or the leaderboard is opened; kept by Meta as part of your Meta account. |
 | Your leaderboard score | Kept by Meta on LumenVision's leaderboard until we delete it at your request (section 7) or remove the leaderboard. |
-| Usernames and friends received for the leaderboard | Only while the leaderboard is on screen; not saved. |
+| Display names and friends received for the leaderboard | Only while the leaderboard is on screen; not saved. |
 | Pointer input | In the app's memory, only while you play. |
 | Data on your headset (section 3) | Until you uninstall the app (or use Settings → Reset All Progress for scores, coins and skins). |
 | Crash reports | Kept by Meta in the developer dashboard under Meta's policies. |
@@ -125,7 +127,7 @@ You can delete it yourself, immediately: **Settings → Reset All Progress** del
 
 ### Any other data
 
-Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**, from any email address, and tell us which data you want deleted. Within **30 days** we delete all data we hold about you, including your entry on LumenVision's leaderboard (give us your Meta username so we can find it) and any emails you have sent us, guide you through deleting the data stored on your headset and in Meta's cloud backup, and confirm the deletion to you by email.
+Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**, from any email address, and tell us which data you want deleted. Within **30 days** we delete all data we hold about you, including your entry on LumenVision's leaderboard (give us your Meta display name or username so we can find it) and any emails you have sent us, guide you through deleting the data stored on your headset and in Meta's cloud backup, and confirm the deletion to you by email.
 
 ### Data held by Meta
 
@@ -135,7 +137,7 @@ Your Meta account and user ID, your purchase of LumenVision and Meta's cloud bac
 
 ## 8. Children
 
-LumenVision is meant for teens and adults (13 and older) and is not directed at children. The app has no chat, no online play and no user-generated content; its only online feature is the leaderboard, which shows Meta usernames and scores. If you believe a child under 13 has sent us personal data by email, contact us and we will delete it.
+LumenVision is meant for teens and adults (13 and older) and is not directed at children. The app has no chat, no online play and no user-generated content; its only online feature is the leaderboard, which shows Meta display names and scores. If you believe a child under 13 has sent us personal data by email, contact us and we will delete it.
 
 ---
 

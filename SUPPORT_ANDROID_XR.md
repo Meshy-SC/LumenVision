@@ -1,5 +1,7 @@
 # LumenVision Support — Android
 
+> This page has moved: https://meshy-sc.github.io/LumenVision/android-xr/support/
+
 LumenVision is a one-tap arcade climbing game for Android phones, tablets and Android XR headsets, published by Meshy on Google Play: one purchase, the same app on all of them (Android 10 or later on phones and tablets).
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
@@ -22,6 +24,13 @@ Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 - Spend coins on the menu to unlock 10 marble skins, from Halo (40 coins) to Vesper (500 coins). Select a skin to wear it.
 - Coins exist only inside the game. They cannot be bought, and LumenVision has no in-app purchases.
 
+## Leaderboard
+
+- The trophy button on the menu opens LumenVision's best-score leaderboard in Google Play Games.
+- It uses your Google Play Games profile. If you already use Play Games, Android signs you in when the game starts; otherwise Play offers to sign you in or create a profile when you tap the trophy. You can play without signing in: your best score then stays on your device.
+- While you are signed in, your best score goes to the leaderboard by itself when a run beats it, and again each time the game starts. Other players see it with your Play Games name.
+- The leaderboard needs an internet connection; the game itself plays offline.
+
 ## Settings
 
 Music and sound effect volume, Reduce Motion (calms idle animations and effects), High Contrast (bright edges on the machines), Send Feedback, Support, Privacy Policy, Reset All Progress, version and credits. The speaker button on the menu turns all sound on or off.
@@ -35,4 +44,4 @@ Music and sound effect volume, Reduce Motion (calms idle animations and effects)
 
 ## Privacy
 
-See the [LumenVision privacy policy for Android](PRIVACY_POLICY_ANDROID_XR.md).
+Your progress and settings are stored on your device. If you are signed in to Google Play Games, your best score goes to Google's leaderboard. LumenVision has no servers, ads or analytics. For full details, including how to delete your data, see the [LumenVision privacy policy for Android](https://meshy-sc.github.io/LumenVision/android-xr/privacy/).
