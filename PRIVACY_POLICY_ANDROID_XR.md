@@ -4,13 +4,13 @@
 
 - **App:** LumenVision (on Google Play, for Android phones, tablets and Android XR headsets)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 18, 2026
+- **Last updated:** December 30, 2026
 
 ---
 
 ## Summary
 
-LumenVision is a paid game on Google Play. It has no in-app purchases, no ads and no accounts of its own. The game plays offline; the app uses the internet only for its best-score leaderboard, through **Google Play Games**. It processes:
+LumenVision is a paid game on Google Play. It has no in-app purchases, no ads and no accounts of its own. The game plays offline; the app uses the internet only for its best-score leaderboard, through **Google Play Games**, and, where an age law applies, for Google Play's answer about your age range (section 2.5). It processes:
 
 - your **touches** on a phone or tablet, or your **hand and eye input** on a headset (where you look or point and pinch on the game's window), while you play, on your device only;
 - your **game progress and settings**, which are stored on your device;
@@ -58,6 +58,16 @@ Google processes your Play Games profile, player ID and score under [Google's Pr
 
 If you email us for support or to request deletion, we receive your email address, your message, and anything you include. We use it only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.
 
+### 2.5 Your age range (Google Play)
+
+Some places have a law that makes app stores tell apps a user's age range (California, from January 1, 2027). When it starts, the app asks Google Play whether such a law applies to you. Where none does, the app asks nothing more.
+
+- **What the app receives:** where a law applies, the app asks Google Play for your age range. Depending on your Google Play settings, Google may first ask you whether to share it. The app receives a range (such as 0 to 12, 13 to 15, 16 to 17, or 18 and over), never your date of birth or your exact age.
+- **How it is used:** for a player under 13, the leaderboard is off (no scores are sent and the button is not shown) and the app never asks for a review. For everyone else, and when no range is shared, nothing changes.
+- **How long it is kept:** only in the app's memory, until it closes. It is never saved, never sent to us or to anyone else, and never used for advertising or statistics.
+
+Google handles your age information under [Google's Privacy Policy](https://policies.google.com/privacy).
+
 ---
 
 ## 3. Data Stored on Your Device
@@ -68,7 +78,10 @@ To keep your game going, the app stores the following in its private storage on 
 - Your coin balance (coins are earned only by playing and cannot be bought), the marble skins you unlocked with coins and the skin you selected
 - The day you last claimed the daily coin reward
 - Whether you have seen the first-run tutorial
-- Your settings: music and sound volume, sound on or off, Reduce Motion and High Contrast
+- Your settings: music and sound volume, sound on or off, haptics on or off (phones), Reduce Motion and High Contrast
+- For the review prompt: the number of levels you have climbed in a row without losing a life, on how many days you have played and the last of them, and which version last asked for a review and when
+
+**Review prompt.** After several levels climbed in a row without losing a life, the app may ask Google Play to show its own review prompt. What you enter there goes to Google Play and is shown publicly there, under its rules; the app never sees it.
 
 **Android backup.** If backup is turned on in your device's settings, Android may include this file in the backup Google keeps for your Google account, so that it can be restored when you install LumenVision again. Only this save file is included. Google runs that backup under [Google's Privacy Policy](https://policies.google.com/privacy); we cannot see it.
 
@@ -100,6 +113,7 @@ The app contains no crash-reporting or analytics code. If you allow your device 
 | Data on your device (section 3) | Until you uninstall the app (or use Settings → Reset All Progress for scores, coins and skins). |
 | Your leaderboard score (Play Games) | Kept by Google with your Play Games profile until you delete your Play Games data (section 7). |
 | Crash reports | Kept by Google in Play Console under Google's policies. |
+| Your age range | Not kept: in the app's memory until it closes (section 2.5). |
 | Emails you send us | While we handle your request (section 2.4). |
 
 ---
@@ -128,7 +142,7 @@ Your Google account, your Play Games profile, your purchase of LumenVision and A
 
 ## 8. Children
 
-LumenVision is meant for teens and adults (13 and older) and is not directed at children. The app has no chat, no online play and no user-generated content; its only online feature is the Play Games leaderboard. If you believe a child under 13 has sent us personal data by email, contact us and we will delete it.
+LumenVision is meant for teens and adults (13 and older) and is not directed at children. The app has no chat, no online play and no user-generated content; its only online feature is the Play Games leaderboard. Where Google Play tells the app that a player is under 13, the leaderboard and the review prompt are off (section 2.5). If you believe a child under 13 has sent us personal data by email, contact us and we will delete it.
 
 ---
 

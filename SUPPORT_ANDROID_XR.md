@@ -13,7 +13,8 @@ Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 - **Coins and combos:** each gap holds a coin. Grab coins in quick succession to raise your combo multiplier (up to x8). Threading a gap right through its centre scores a PERFECT bonus.
 - **Faster and harder:** every 120 points is a new level. The climb speeds up, gaps narrow and more gates slide from side to side. The challenge comes in waves, with calmer stretches in between.
 - **Lives and checkpoints:** you start with 3 lives and can bank up to 5 (bonus lives at 500, 1,500, 3,000, 5,000 and 8,000 points). Every 10th gate is a checkpoint. After losing a life you come back just above your last checkpoint, with a shield and a clear stretch of shaft ahead before the next gate.
-- **Pause:** the pause button at the top left, or the system Back gesture. Leaving the game (or, on a phone, pulling down the notification shade) also pauses the run. From the pause screen you can return to the menu (the run is then not counted).
+- **Pause:** the pause button at the top left, or the system Back gesture. Resume goes on. Leaving the game (or, on a phone, pulling down the notification shade) also pauses the run. From the pause screen you can return to the menu (the run is then not counted).
+- **How to Play** is behind the question mark on the menu, and in Settings.
 - The first time you play, the climb waits for your first tap or pinch.
 
 - **Screen:** on a phone the game plays in portrait, full screen, as the climb is tall; tablets play it either way up (wider screens show the tower beyond the shaft). The system bars come back with a swipe from the edge.
@@ -21,7 +22,7 @@ Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 ## Coins and skins
 
 - Coins you collect are added to your wallet when a run ends. Once a day the menu offers a daily reward of 25 coins.
-- Spend coins on the menu to unlock 10 marble skins, from Halo (40 coins) to Vesper (500 coins). Select a skin to wear it.
+- Spend coins on the menu, under "Your Marble", to unlock marbles, from Halo (40 coins) to Vesper (500 coins). The arrows or a sideways swipe go through them; a marble you own is chosen as soon as you see it. Before coins are spent, the game asks.
 - Coins exist only inside the game. They cannot be bought, and LumenVision has no in-app purchases.
 
 ## Leaderboard
@@ -33,7 +34,7 @@ Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
 ## Settings
 
-Music and sound effect volume, Reduce Motion (calms idle animations and effects), High Contrast (bright edges on the machines), Send Feedback, Support, Privacy Policy, Reset All Progress, version and credits. The speaker button on the menu turns all sound on or off.
+Sound effects (they turn the music on and off too), music and sound volume, haptics (on phones that have them), Reduce Motion (calms idle animations and effects), High Contrast (bright edges on the machines), How to Play, Send Feedback, Support, Privacy Policy, credits and version, and Reset All Progress.
 
 ## Your progress
 
