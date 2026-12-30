@@ -4,7 +4,7 @@
 
 - **App:** LumenVision (on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 21, 2026
+- **Last updated:** December 30, 2026
 
 ---
 
@@ -79,6 +79,9 @@ To keep your game going, the app stores the following in its private storage on 
 - The day you last claimed the daily coin reward
 - Whether you have seen the first-run tutorial
 - Your settings: music and sound volume, sound on or off, Reduce Motion and High Contrast
+- For the review prompt: the number of levels you have climbed in a row without losing a life, on how many days you have played and the last of them, and which version last asked for a review and when; also how long you have played in all, because Meta asks for 10 minutes first
+
+**Review prompt.** After several levels climbed in a row without losing a life, the app may ask Meta to show its own review prompt. What you enter there goes to Meta and is shown publicly there, under its rules.
 
 **Meta cloud backup.** If cloud backup is turned on in your headset's settings, Meta Horizon OS may include this data in the backup Meta keeps for your Meta account, so that it can be restored when you install LumenVision again, on the same headset or another one. Meta runs that backup under [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
 
